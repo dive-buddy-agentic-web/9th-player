@@ -1,0 +1,59 @@
+1
+00:00:09,600 --> 00:00:15,200
+A tournament booth always has a line.
+
+2
+00:00:15,400 --> 00:00:20,600
+A sign-up form loses them. Venue Wi-Fi loses them too.
+
+3
+00:00:20,800 --> 00:00:24,600
+So the game asks for one finger, and forty seconds.
+
+4
+00:00:26,600 --> 00:00:33,000
+One tap to join the ninth — no account, no install, no network.
+
+5
+00:00:33,200 --> 00:00:40,200
+The person at the screen becomes the ninth player.
+
+6
+00:00:42,600 --> 00:00:50,400
+40-second loop: three 12-second waves.
+
+7
+00:00:50,600 --> 00:00:58,200
+Tap the clouds, skip the storms, push the combo to nine.
+
+8
+00:01:00,400 --> 00:01:09,200
+Score, combo, accuracy — and a call sign for the top five.
+
+9
+00:01:11,600 --> 00:01:20,000
+Every run is added to one shared team total on a second screen.
+
+10
+00:01:20,200 --> 00:01:29,200
+Nine pro ghosts, 15,000 to 450,000 — the whole line clears them.
+
+11
+00:01:31,600 --> 00:01:39,000
+One browser profile: localStorage holds the day,
+
+12
+00:01:39,200 --> 00:01:44,400
+a broadcast channel carries the live run. No router, no server.
+
+13
+00:01:46,600 --> 00:01:55,400
+Junie CLI audited the build: 54 references, none broken — one icon absent from the offline cache.
+
+14
+00:01:55,600 --> 00:02:01,400
+It patched the service worker, then re-checked 56 references: zero missing.
+
+15
+00:02:03,400 --> 00:02:10,400
+Offline PWA. Same folder wraps with Capacitor for the stores.

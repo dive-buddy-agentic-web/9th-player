@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>9TH PLAYER — booth board</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="description" content="9TH PLAYER booth board — live team score, pro ghost goal and today's top five, synced offline with the player screen." />
+<meta name="theme-color" content="#0B132B" />
+<meta name="color-scheme" content="dark" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+<link rel="preload" href="fonts/sora-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="css/board.css" />
+</head>
+<body>
+<canvas id="bg"></canvas>
+
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo9"><img src="icons/icon.svg" alt="" /></div>
+      <div class="brandtxt">
+        <b>9TH PLAYER</b>
+        <span>THE LINE BECOMES THE TEAM</span>
+      </div>
+    </div>
+    <div class="hdr-right">
+      <div class="badge" id="ghostBadge"><span class="n"></span>GHOST 01 · STRATUS</div>
+      <div class="clock" id="clock">--:--</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel team" aria-label="Today's team score">
+      <div class="eyebrow">TODAY'S TEAM SCORE</div>
+      <div class="teamval" id="teamVal">0</div>
+
+      <div class="gauge">
+        <div class="fill" id="teamFill"></div>
+        <div class="mark"></div>
+      </div>
+      <div class="gaugeRow">
+        <span id="gaugeBase">0</span>
+        <span class="pct" id="gaugePct">0%</span>
+        <span id="gaugeNext">15,000</span>
+      </div>
+
+      <div class="crestwrap">
+        <svg id="crestSvg" viewBox="0 0 340 340" aria-hidden="true"></svg>
+        <div class="crestCenter">
+          <div class="cLabel">PRO GHOST</div>
+          <div class="cNum" id="cNum">01</div>
+          <div class="cName" id="cName">STRATUS</div>
+          <div class="cTarget" id="cTarget">AT 15,000</div>
+        </div>
+      </div>
+
+      <div class="kpis">
+        <div><div class="k">Players</div><div class="v" id="kRuns">0</div></div>
+        <div><div class="k">Avg run</div><div class="v" id="kAvg">0</div></div>
+        <div><div class="k">Best run</div><div class="v" id="kBest">—</div></div>
+      </div>
+    </section>
+
+    <aside>
+      <section class="panel live" id="livePanel" aria-label="Now playing">
+        <div class="liveTag"><span class="dot"></span><span id="liveTagTxt">STANDBY</span></div>
+        <div class="liveName" id="liveName">WAITING FOR THE 9TH PLAYER</div>
+        <div class="liveScore" id="liveScore">0</div>
+        <div class="liveRow">
+          <span>WAVE <b id="liveWave">–</b></span>
+          <span>COMBO <b id="liveCombo">×1</b></span>
+          <span>ACC <b id="liveAcc">–</b></span>
+        </div>
+        <div class="liveBar"><i id="liveBarFill"></i></div>
+        <div class="liveIdle" id="liveIdle">TAP THE PLAYER SCREEN TO JOIN</div>
+      </section>
+
+      <section class="panel top5" aria-label="Today's top five">
+        <div class="secHead">TOP 5 · TODAY <span>LOCAL · NO WIFI</span></div>
+        <ol id="topList"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <span class="sync" id="syncTag"><i></i><span id="syncTxt">SYNC · LOCAL CHANNEL</span></span>
+    <span>SKY'S THE LIMIT HACKATHON 2026 · CATEGORY III · ORIGINAL ART</span>
+  </footer>
+</div>
+
+<div id="celebrate" aria-live="polite">
+  <div class="celK" id="celK">PRO GHOST DEFEATED</div>
+  <div class="celM" id="celM">GHOST 01 · STRATUS</div>
+  <div class="celS" id="celS">TEAM 15,000</div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/store.js"></script>
+<script src="js/board.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>9TH PLAYER — booth mini game</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no" />
+<meta name="description" content="9TH PLAYER — a 40-second booth mini game where the queue becomes the team. Original art, offline-first, no install." />
+<meta name="theme-color" content="#0B132B" />
+<meta name="color-scheme" content="dark" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="9TH PLAYER" />
+<meta name="application-name" content="9TH PLAYER" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+<link rel="preload" href="fonts/sora-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+<canvas id="field"></canvas>
+
+<!-- ============================ PLAY HUD ============================ -->
+<div id="hud" aria-hidden="true">
+  <div class="runbar"><i id="runFill"></i></div>
+
+  <div class="hud-top">
+    <div class="wavebox">
+      <div class="wlabel">WAVE <b id="hudWaveNum">1</b> / 3</div>
+      <div class="wname" id="hudWaveName">FIRST LIGHT</div>
+      <div class="wbar"><i id="w1"></i><i id="w2"></i><i id="w3"></i></div>
+    </div>
+    <div class="scorebox">
+      <div class="slabel">SCORE</div>
+      <div class="sval" id="hudScore">0</div>
+    </div>
+    <div class="combobox">
+      <div class="clabel">COMBO</div>
+      <div class="cval" id="hudCombo">×1</div>
+      <div class="cgauge"><i id="hudComboFill"></i></div>
+    </div>
+  </div>
+
+  <div class="hud-bot">
+    <div class="teambox">
+      <div class="teamrow">
+        <span>TEAM SCORE <b id="hudTeam">0</b></span>
+        <span id="hudGhost">GHOST 01 · 15,000</span>
+      </div>
+      <div class="tbar">
+        <div class="fill" id="hudTeamFill"></div>
+        <div class="ghostmark"></div>
+      </div>
+    </div>
+    <div class="hud-right">
+      <div class="iconbtn" id="btnMute" role="button" tabindex="0" title="Sound on/off (M)" aria-label="Mute sound">♪</div>
+      <div class="iconbtn" id="btnFull" role="button" tabindex="0" title="Fullscreen (F)" aria-label="Fullscreen">⛶</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ ATTRACT ============================ -->
+<div class="screen on" id="attract">
+  <div class="att-inner">
+    <div class="eyebrow">SKY'S THE LIMIT HACKATHON 2026 · CATEGORY III</div>
+    <div class="title-wrap">
+      <div class="title-9">9<span class="th">TH</span></div>
+      <div class="title-player">PLAYER</div>
+    </div>
+    <div class="tagline">The line becomes the team</div>
+    <div class="join" id="btnJoin" role="button" tabindex="0">TAP TO JOIN THE 9TH</div>
+    <div class="hint">TAP THE CLOUDS · 40 SECONDS · ONE FINGER</div>
+  </div>
+</div>
+
+<div class="att-strip" id="attStrip">
+  <div class="stat">
+    <div class="k">Team score</div>
+    <div class="v ice" id="attTeam">0</div>
+    <div class="sub" id="attRuns">0 players</div>
+  </div>
+  <div class="stat">
+    <div class="k">Next ghost</div>
+    <div class="v" id="attGhost">STRATUS</div>
+    <div class="sub" id="attGhostSub">target 15,000 · 0%</div>
+  </div>
+  <div class="stat">
+    <div class="k">Best run</div>
+    <div class="v" id="attBest">—</div>
+    <div class="sub" id="attBestSub">today</div>
+  </div>
+</div>
+
+<div class="att-corner" id="attCorner">
+  <div class="iconbtn" id="btnMute2" role="button" tabindex="0" title="Sound on/off (M)" aria-label="Mute sound">♪</div>
+  <div class="iconbtn" id="btnFull2" role="button" tabindex="0" title="Fullscreen (F)" aria-label="Fullscreen">⛶</div>
+</div>
+<div class="att-note" id="attNote">BOOTH 09 · ORIGINAL ART · OFFLINE READY</div>
+
+<!-- ============================= READY ============================= -->
+<div class="screen" id="ready">
+  <div class="ready-inner">
+    <div class="ready-label">SURGE INCOMING</div>
+    <div class="ready-main">TAP THE CLOUDS</div>
+    <div class="ready-sub">DODGE THE STORMS · CHASE THE ×9 COMBO</div>
+    <div class="ready-ring"></div>
+  </div>
+</div>
+
+<!-- ============================ RESULT ============================= -->
+<div class="screen" id="resultScreen">
+  <div class="card">
+    <div class="rc-top">
+      <div class="rc-label">RUN COMPLETE</div>
+      <div class="rc-rank" id="rcRank"></div>
+    </div>
+    <div class="rc-score" id="rcScore">0</div>
+    <div class="rc-sub" id="rcSub">POINTS</div>
+
+    <div class="rc-stats">
+      <div><span class="k">Best combo</span><span class="v" id="rcCombo">×0</span></div>
+      <div><span class="k">Accuracy</span><span class="v" id="rcAcc">0%</span></div>
+      <div><span class="k">Criticals</span><span class="v" id="rcCrit">0</span></div>
+      <div><span class="k">Wave bonus</span><span class="v" id="rcBonus">0</span></div>
+    </div>
+
+    <div class="rc-team">
+      <div class="rc-team-row"><span>TEAM CONTRIBUTION</span><b id="rcContrib">+0</b></div>
+      <div class="tbar">
+        <div class="fill" id="rcBar"></div>
+        <div class="ghostmark"></div>
+      </div>
+      <div class="rc-note" id="rcNote"></div>
+    </div>
+
+    <div class="rc-name" id="rcNameWrap" hidden>
+      <span class="txt">Top 5 — claim your call sign</span>
+      <button type="button" id="btnName">SET 3 LETTERS</button>
+    </div>
+
+    <div class="rc-foot">
+      <span class="cta">TAP TO PLAY AGAIN</span>
+      <span class="tm" id="rcTimer">AUTO RESET IN 20s</span>
+    </div>
+  </div>
+</div>
+
+<!-- ========================== CELEBRATION ========================== -->
+<div id="celebrate" aria-live="polite">
+  <div class="cel-kicker" id="celKicker">PRO GHOST DEFEATED</div>
+  <div class="cel-main" id="celMain">GHOST 01 · STRATUS</div>
+  <div class="cel-sub" id="celSub">TEAM 15,000</div>
+</div>
+
+<!-- ============================ KEYPAD ============================= -->
+<div id="keypad">
+  <div class="kp">
+    <h3>Your call sign</h3>
+    <div class="kp-slots">
+      <span id="s0" class="empty">–</span>
+      <span id="s1" class="empty">–</span>
+      <span id="s2" class="empty">–</span>
+    </div>
+    <div class="kp-grid" id="kpGrid"></div>
+    <div class="kp-foot">
+      <button type="button" class="ghost" id="kpDel">DELETE</button>
+      <button type="button" id="kpDone">SAVE</button>
+    </div>
+  </div>
+</div>
+
+<div id="debug"></div>
+
+<script src="js/core.js"></script>
+<script src="js/store.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>

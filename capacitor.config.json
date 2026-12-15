@@ -1,0 +1,18 @@
+{
+  "appId": "com.ninthplayer.app",
+  "appName": "9TH PLAYER",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#06101F",
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "android": {
+    "backgroundColor": "#06101F",
+    "allowMixedContent": false
+  }
+}
