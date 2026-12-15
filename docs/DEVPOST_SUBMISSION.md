@@ -3,12 +3,14 @@
 Copy-paste text for the Cloud9 × JetBrains *Sky's the Limit* Hackathon 2026 submission form
 (https://cloud9.devpost.com/). Every field below matches the order of the Devpost form.
 
-**Live and repository links are filled in — one placeholder is left.**
+**Every link is filled in — no placeholders left.**
 
-| Placeholder | Replace with |
+| Field | Value |
 |---|---|
-| `{{YOUTUBE_URL}}` | **YOUTUBE ONLY** — upload `docs/9th_player_demo.mp4` (2:21, English narration, ≤ 3 min) to YouTube as public |
-| — | Live player: `https://dive-buddy-agentic-web.github.io/9th-player/` · board: `…/9th-player/board.html` · source: `https://github.com/dive-buddy-agentic-web/9th-player` |
+| Demo video (YouTube, public, 2:21) | `https://youtu.be/z65xNnOJjCc` |
+| Live player | `https://dive-buddy-agentic-web.github.io/9th-player/` |
+| Board (2nd screen) | `https://dive-buddy-agentic-web.github.io/9th-player/board.html` |
+| Source | `https://github.com/dive-buddy-agentic-web/9th-player` |
 
 Category to select: **Category 3 — Event Mini Game** (one category only).
 
@@ -29,7 +31,7 @@ A 40-second booth game where the queue becomes the team: every visitor's score s
 ## Thumbnail / video
 
 Upload `docs/screenshots/01_attract.jpg` or `docs/screenshots/09_celebration.jpg` as the thumbnail.
-Video URL: `{{YOUTUBE_URL}}` (the local master is `docs/9th_player_demo.mp4`, 2:21, 1080p30, English narration, captions in `docs/9th_player_demo.srt`).
+Video URL: `https://youtu.be/z65xNnOJjCc` (public on YouTube, 2:21 — the local master is `docs/9th_player_demo.mp4`, 2:21, 1080p30, English narration, captions in `docs/9th_player_demo.srt`).
 
 ## About the project
 
@@ -96,7 +98,7 @@ A booth game is not a small game; it is a game with a different success conditio
 - **Play (player screen):** https://dive-buddy-agentic-web.github.io/9th-player/
 - **Second screen (booth board):** https://dive-buddy-agentic-web.github.io/9th-player/board.html — open it beside the game in the same browser to watch the live run, the team gauge and today's Top 5 mirror themselves with no network.
 - **Source, docs and demo video:** https://github.com/dive-buddy-agentic-web/9th-player
-- **Demo video:** {{YOUTUBE_URL}}
+- **Demo video (YouTube):** https://youtu.be/z65xNnOJjCc
 
 A note for judges: the two-screen sync is a same-profile feature by design. To see it, open the player screen and `board.html` as two tabs or two windows of the same browser — the board follows a live run tick by tick, with no server and no Wi-Fi.
 
@@ -118,7 +120,7 @@ HTML5, CSS3, JavaScript, Canvas API, Web Audio API, Service Worker, Progressive 
 | Live demo | `https://dive-buddy-agentic-web.github.io/9th-player/` |
 | Second screen | `https://dive-buddy-agentic-web.github.io/9th-player/board.html` |
 | Code repository | `https://github.com/dive-buddy-agentic-web/9th-player` |
-| Demo video (YouTube, public, ≤ 3 min) | `{{YOUTUBE_URL}}` |
+| Demo video (YouTube, public, ≤ 3 min) | `https://youtu.be/z65xNnOJjCc` |
 | Methodology write-up | `https://github.com/dive-buddy-agentic-web/9th-player/blob/main/METHODOLOGY.md` |
 | AI showcase (bonus entry) | `https://github.com/dive-buddy-agentic-web/9th-player/blob/main/AI_SHOWCASE.md` |
 | Junie session transcripts | `https://github.com/dive-buddy-agentic-web/9th-player/tree/main/.junie` |
@@ -181,7 +183,7 @@ Direct URL: `https://github.com/dive-buddy-agentic-web/9th-player/blob/main/AI_S
 - [ ] Live demo URL returns HTTP 200 and the game is playable in a normal browser tab
 - [ ] `board.html` opens beside it in the same browser and mirrors a run
 - [ ] Repository is public, `LICENSE` (MIT) sits in the root and shows in the About panel
-- [ ] Demo video uploaded to YouTube as **public**, **≤ 3 minutes**, English narration (master: `docs/9th_player_demo.mp4`, 2:21)
-- [ ] All placeholders in this file replaced and the file re-read once for leftovers
+- [x] Demo video uploaded to YouTube as **public**, **≤ 3 minutes**, English narration — https://youtu.be/z65xNnOJjCc (2:21)
+- [x] All placeholders in this file replaced and the file re-read once for leftovers
 - [ ] Category 3 (Event Mini Game) selected — one category only
 - [ ] Account and team details on Devpost filled in; submission made before **2027-01-12 11:00 PST (2027-01-13 04:00 KST)**, target 1/10 for buffer

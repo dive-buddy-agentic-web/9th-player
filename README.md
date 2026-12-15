@@ -13,7 +13,7 @@ No accounts, no network, no install. Open the page and play.
 **Booth board (second screen):** [board.html](https://dive-buddy-agentic-web.github.io/9th-player/board.html) — open it beside the game in the same browser to watch the team meter move ·
 **Source:** [github.com/dive-buddy-agentic-web/9th-player](https://github.com/dive-buddy-agentic-web/9th-player)
 
-▶ **Watch the demo:** [`docs/9th_player_demo.mp4`](docs/9th_player_demo.mp4) — 2:21, 1080p30, English narration.
+▶ **Watch the demo:** [**YouTube**](https://youtu.be/z65xNnOJjCc) — 2:21, 1080p30, English narration (same cut as [`docs/9th_player_demo.mp4`](docs/9th_player_demo.mp4)).
 
 ---
 
