@@ -118,6 +118,10 @@ python3 -m http.server 8000
     └── screenshots/         verification captures
 ```
 
+Both variable fonts are under the SIL Open Font License 1.1 and are **not** covered by the MIT
+licence above: `fonts/sora-var.woff2` is Sora, `fonts/inter-var.woff2` is Inter, and their licence
+texts sit beside them as `fonts/OFL-Sora.txt` and `fonts/OFL-Inter.txt`.
+
 Classic scripts, one namespace (`window.NP`), **zero dependencies**, zero build step.
 Every file also works from `file://`; service worker and install metadata simply go quiet there.
 
