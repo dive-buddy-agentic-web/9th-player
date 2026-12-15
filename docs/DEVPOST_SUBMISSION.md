@@ -3,13 +3,12 @@
 Copy-paste text for the Cloud9 × JetBrains *Sky's the Limit* Hackathon 2026 submission form
 (https://cloud9.devpost.com/). Every field below matches the order of the Devpost form.
 
-**Before submitting, replace the two placeholders**
+**Live and repository links are filled in — one placeholder is left.**
 
 | Placeholder | Replace with |
 |---|---|
-| `{{LIVE_URL}}` | GitHub Pages player URL — `https://<account>.github.io/9th-player/` |
-| `{{REPO_URL}}` | Public repository URL — `https://github.com/<account>/9th-player` |
-| `{{YOUTUBE_URL}}` | Public YouTube URL of `docs/9th_player_demo.mp4` (2:21, English narration, ≤ 3 min) |
+| `{{YOUTUBE_URL}}` | **YOUTUBE ONLY** — upload `docs/9th_player_demo.mp4` (2:21, English narration, ≤ 3 min) to YouTube as public |
+| — | Live player: `https://dive-buddy-agentic-web.github.io/9th-player/` · board: `…/9th-player/board.html` · source: `https://github.com/dive-buddy-agentic-web/9th-player` |
 
 Category to select: **Category 3 — Event Mini Game** (one category only).
 
@@ -94,9 +93,9 @@ A booth game is not a small game; it is a game with a different success conditio
 
 ### Try it out
 
-- **Play (player screen):** {{LIVE_URL}}
-- **Second screen (booth board):** {{LIVE_URL}}board.html — open it beside the game in the same browser to watch the live run, the team gauge and today's Top 5 mirror themselves with no network.
-- **Source, docs and demo video:** {{REPO_URL}}
+- **Play (player screen):** https://dive-buddy-agentic-web.github.io/9th-player/
+- **Second screen (booth board):** https://dive-buddy-agentic-web.github.io/9th-player/board.html — open it beside the game in the same browser to watch the live run, the team gauge and today's Top 5 mirror themselves with no network.
+- **Source, docs and demo video:** https://github.com/dive-buddy-agentic-web/9th-player
 - **Demo video:** {{YOUTUBE_URL}}
 
 A note for judges: the two-screen sync is a same-profile feature by design. To see it, open the player screen and `board.html` as two tabs or two windows of the same browser — the board follows a live run tick by tick, with no server and no Wi-Fi.
@@ -116,13 +115,13 @@ HTML5, CSS3, JavaScript, Canvas API, Web Audio API, Service Worker, Progressive 
 
 | Field | Value |
 |---|---|
-| Live demo | `{{LIVE_URL}}` |
-| Second screen | `{{LIVE_URL}}board.html` |
-| Code repository | `{{REPO_URL}}` |
+| Live demo | `https://dive-buddy-agentic-web.github.io/9th-player/` |
+| Second screen | `https://dive-buddy-agentic-web.github.io/9th-player/board.html` |
+| Code repository | `https://github.com/dive-buddy-agentic-web/9th-player` |
 | Demo video (YouTube, public, ≤ 3 min) | `{{YOUTUBE_URL}}` |
-| Methodology write-up | `{{REPO_URL}}/blob/main/METHODOLOGY.md` |
-| AI showcase (bonus entry) | `{{REPO_URL}}/blob/main/AI_SHOWCASE.md` |
-| Junie session transcripts | `{{REPO_URL}}/tree/main/.junie` |
+| Methodology write-up | `https://github.com/dive-buddy-agentic-web/9th-player/blob/main/METHODOLOGY.md` |
+| AI showcase (bonus entry) | `https://github.com/dive-buddy-agentic-web/9th-player/blob/main/AI_SHOWCASE.md` |
+| Junie session transcripts | `https://github.com/dive-buddy-agentic-web/9th-player/tree/main/.junie` |
 
 ## Tooling explanation (JetBrains tools — required field)
 
@@ -175,7 +174,7 @@ build; the JetBrains tool in this submission is Junie CLI, used for the audit an
 
 ## Bonus prize entry (optional field)
 
-Direct URL: `{{REPO_URL}}/blob/main/AI_SHOWCASE.md` — the in-repository document of the two Junie CLI sessions, written to be read by JetBrains engineers: what the agent did, the false positive it produced, the browser it could not launch, and where a human still had to choose.
+Direct URL: `https://github.com/dive-buddy-agentic-web/9th-player/blob/main/AI_SHOWCASE.md` — the in-repository document of the two Junie CLI sessions, written to be read by JetBrains engineers: what the agent did, the false positive it produced, the browser it could not launch, and where a human still had to choose.
 
 ## Submission checklist
 

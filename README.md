@@ -9,6 +9,10 @@ line pushes against nine **PRO GHOST** targets, on a second screen everyone can 
 
 No accounts, no network, no install. Open the page and play.
 
+▶ **Play it now:** [**dive-buddy-agentic-web.github.io/9th-player**](https://dive-buddy-agentic-web.github.io/9th-player/) — the player screen, live on GitHub Pages ·
+**Booth board (second screen):** [board.html](https://dive-buddy-agentic-web.github.io/9th-player/board.html) — open it beside the game in the same browser to watch the team meter move ·
+**Source:** [github.com/dive-buddy-agentic-web/9th-player](https://github.com/dive-buddy-agentic-web/9th-player)
+
 ▶ **Watch the demo:** [`docs/9th_player_demo.mp4`](docs/9th_player_demo.mp4) — 2:21, 1080p30, English narration.
 
 ---
@@ -34,7 +38,9 @@ sells the game. 20 seconds without input returns it to attract for the next pers
 
 ## Run it
 
-**Fastest:** double-click `index.html`. Everything is local files; no build step, no server, no CDN.
+**Hosted:** <https://dive-buddy-agentic-web.github.io/9th-player/> — the GitHub Pages build is this same folder, unchanged.
+
+**Fastest locally:** double-click `index.html`. Everything is local files; no build step, no server, no CDN.
 
 **Recommended (enables the PWA/offline install):** serve the folder over HTTP.
 
@@ -102,10 +108,12 @@ python3 -m http.server 8000
 ├── METHODOLOGY.md           design decisions and their evidence
 ├── AI_SHOWCASE.md           the Junie CLI sessions, stated plainly
 ├── LICENSE                  MIT
+├── .nojekyll                serve the folder as-is on GitHub Pages
 ├── .junie/                  Junie CLI session evidence (transcripts, patch, no credentials)
 └── docs/
     ├── 9th_player_demo.mp4  demo video (2:21, 1080p30)
     ├── 9th_player_demo.srt  the same captions as a subtitle file
+    ├── DEVPOST_SUBMISSION.md  the submission text, field by field
     ├── JUNIE_CHECK.md       CLI install/feasibility note
     └── screenshots/         verification captures
 ```
@@ -168,6 +176,7 @@ targets, cobalt and electric-cyan, a nine-node crest where each lit node is one 
 | [`METHODOLOGY.md`](METHODOLOGY.md) | Problem, 40-second loop, two-screen no-Wi-Fi architecture, original art, 60 fps and packaging decisions |
 | [`AI_SHOWCASE.md`](AI_SHOWCASE.md) | What Junie CLI actually did, what it could not do, where it was wrong |
 | [`docs/9th_player_demo.mp4`](docs/9th_player_demo.mp4) | 2:21 English demo, 1920×1080 / 30 fps, narrated and captioned (captions also as [`docs/9th_player_demo.srt`](docs/9th_player_demo.srt)) |
+| [`docs/DEVPOST_SUBMISSION.md`](docs/DEVPOST_SUBMISSION.md) | The Devpost submission text: name, elevator pitch, About the project, Built with, Tooling explanation |
 | [`LICENSE`](LICENSE) | MIT, © 2026 Jongbin Oh (@jenn) |
 
 ## JetBrains tooling
