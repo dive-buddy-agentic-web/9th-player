@@ -5,6 +5,8 @@ Copy-paste text for the Cloud9 × JetBrains *Sky's the Limit* Hackathon 2026 sub
 
 **Every link is filled in — no placeholders left.**
 
+> **Submitted 2026-12-16** — https://devpost.com/software/9th-player (submission id `1351425`, `draft: false`, Category 3 + JetBrains bonus). Editable until the deadline (2027-01-12 14:00 EST / 2027-01-13 04:00 KST).
+
 | Field | Value |
 |---|---|
 | Demo video (YouTube, public, 2:21) | `https://youtu.be/z65xNnOJjCc` |
